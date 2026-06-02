@@ -1,0 +1,78 @@
+/*variables y configuracion*/
+:root{
+--primary-color:#2563eb;
+--secondary-color:#F59e0b;
+--bg-color:#f8fafc;
+--text-color:#1e293b;
+--white:#ffffff;
+--transition:all 0.3s easy;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+Body{
+front-family:"segoe UI", roboto, calibri, helvetica, arial, Sansserefi
+line-heigth: 1.6;
+background-calor: var(--bg-color);
+color:var(--text-color);
+front-size:1.125rem;
+}
+/*layout responsivo*/
+.container{
+width:90%;
+max-width:1200px;
+margin;0 auto;
+paddieng:20px;
+}
+/*hipervinculos*/
+a{
+color:var(--primaty-color);
+text-decoration:none;
+front-weight:600;
+position:relative;
+pading-bottom:2px;
+outline:none;
+}
+a::after{
+content:'';
+position:absolute;
+width:0;
+heigth:2px;
+bottom:0;
+left:0;
+background-color:var(--secondary-color);
+transiton:var(--transition);
+}
+a:hover::after,a:focus::after{
+width:100%;
+}
+a:focus{
+outline:3px solid var(--secondary-color);
+outline-offset:4px;
+border-radius:2px;
+}
+/*imagenes*/
+img{
+max-width:100%;
+heigth:auto;
+border-radious;12px;
+box-shadow:0 4px 6px -1px rgba(0, 0, 0, 0.1);
+transition: var(--transition);
+filter:grayscale(20%);
+img:hover{
+transform:TranslateY(-5px);
+box-shadow:0 20px 25px rgba(0,0,0,0.1);
+.filter:grayscale(0%);
+}
+/*media responsividad*/
+@media(max-width 768px)
+{
+body{
+font-size: 1rem;
+}
+.container{
+width:95%;
+}
+}
